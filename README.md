@@ -10,7 +10,7 @@ scrcpy as a separate program. Its output appears in a log panel inside the windo
 It is written in C11 with [raylib](https://www.raylib.com/) and
 [raygui](https://github.com/raysan5/raygui).
 
-![The main window, Video tab](docs/screenshots/main-video.png)
+![The main window, Video tab](screenshots/main-video.png)
 
 *The main window.*
 
